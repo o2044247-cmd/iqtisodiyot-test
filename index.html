@@ -1,0 +1,172 @@
+<!doctype html><html lang="uz"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Iqtisodiyot nazariyasi testi</title>
+<style>:root{color-scheme:light dark;--b:#f2f5f4;--c:#fff;--t:#14231f;--a:#0f6b52}@media(prefers-color-scheme:dark){:root{--b:#101a17;--c:#1a2824;--t:#e8f0ed;--a:#4fc3a1}}body{background:var(--b);color:var(--t);font:17px/1.45 system-ui,sans-serif;max-width:40rem;margin:auto;padding:16px}input,button,select{box-sizing:border-box;font:inherit;display:block;width:100%;text-align:left;margin:10px 0;padding:13px;border:2px solid #8886;border-radius:8px;background:var(--c);color:var(--t)}.ok{border-color:#1a9b4b;background:#1a9b4b33}.no{border-color:#d33;background:#d333}h1{font-size:1.3rem;color:var(--a)}</style>
+<div id="app"></div><script>
+const D=`1|Boylik pul-oltindan iborat, savdoda paydo bo‘ladi degan oqim?|Merkantilizm|Fiziokratlar|Marksizm|Monetarizm
+2|O‘zbekiston, Rossiya, Ukraina bozorlari qaysi turga kiradi?|Milliy bozor|Mahalliy|Mintaqaviy|Jahon
+3|Aqliy mehnat mahsuli sotiladigan bozor?|Intellektual tovarlar bozori|Mehnat bozori|Moliya bozori|Iste’mol bozori
+4|Mashina, uskuna, xomashyo, yoqilg‘i bozori?|Ishlab chiqarish vositalari bozori|Iste’mol bozori|Mehnat bozori|Moliya bozori
+5|Aksiya, obligatsiya, veksel, chek, depozit bozori?|Moliya bozori|Valyuta bozori|Tovar bozori|Mehnat bozori
+6|Osiyo va G‘arbiy Yevropa bozorlari qaysi turga kiradi?|Mintaqaviy|Milliy|Mahalliy|Jahon
+7|Iqtisodiyot nazariyasi fanining vazifasi?|Iqtisodiy qonunlarni ochib, amaliyotga tavsiya berish|Faqat soliq yig‘ish|Buxgalteriya yuritish|Qonunlar qabul qilish
+8|Iqtisodiyot nazariyasi qaysi fanlar guruhiga kiradi?|Ijtimoiy fanlar|Tabiiy fanlar|Texnika fanlari|Aniq fanlar
+9|Barcha iqtisodiy resurslarning umumiy xususiyati?|Cheklanganligi|Cheksizligi|Tekinligi|Tiklanishi
+10|Dalillardan qonun-qoidalarga (amaliyotdan nazariyaga) borish usuli?|Induksiya|Deduksiya|Analiz|Abstraksiya
+11|Faoliyat turlari yoki natijalarini o‘zaro almashish?|Ayirboshlash|Taqsimot|Iste’mol|Ishlab chiqarish
+12|Mahsulot va xizmatlardan ehtiyoj uchun foydalanish?|Iste’mol|Ayirboshlash|Taqsimot|Ishlab chiqarish
+13|Insonning hayotiy vositalarga zarurati?|Ehtiyoj|Talab|Manfaat|Naflilik
+14|Bilim, dam olish, madaniy saviya ehtiyojlari?|Ma’naviy|Moddiy|Fiziologik|Mudofaa
+15|Chegara daxlsizligi, mudofaaga ehtiyoj?|Umumijtimoiy|Shaxsiy|Ma’naviy|Ishlab chiqarish
+16|Iqtisodiy resurslar to‘g‘ri berilgan qator?|Yer, kapital, mehnat, tadbirkorlik|Pul, foyda, soliq|Talab, taklif, narx|Ish haqi, renta, foiz
+17|Birga, reja asosida ishlaydigan kishilar guruhining eng oddiy uyushmasi?|Oddiy kooperatsiya|Manufaktura|Fabrika|Korporatsiya
+18|Mehnat taqsimotiga asoslangan, mashinasiz kooperatsiya?|Manufaktura|Fabrika|Oddiy kooperatsiya|Konveyer
+19|Urf-odat va an’analarga asoslangan tizim?|An’anaviy iqtisodiyot|Bozor|Ma’muriy-buyruqbozlik|Aralash
+20|Sotish, meros qoldirish, hadya, ijaraga berish huquqi mulkning qaysi jihati?|Tasarruf etish|Egalik qilish|Foydalanish|O‘zlashtirish
+21|Mulkning nafli jihatlarini iste’mol qilish?|Foydalanish|Tasarruf etish|Egalik qilish|Ijara
+22|Sohibkorga qarashli, yollanma mehnatli, foydaga qaratilgan mulk?|Xususiy mulk|Shaxsiy|Davlat|Jamoa
+23|Jamoaga birlashganlar birgalikda o‘zlashtiradigan mulk?|Jamoa mulki|Xususiy|Davlat|Shaxsiy
+24|Mulkdorlar sinfi qachon vujudga keladi?|Mulk ayrim kishilar qo‘lida to‘planganda|Hamma mulk umumiy bo‘lganda|Pul yo‘qolganda|Davlat mulkni bekor qilganda
+25|Keyingi naflilikning pasayishi sotuvchini qanday qarorga olib keladi?|Ko‘proq sotish uchun narxni pasaytirish|Narxni oshirish|Sotishni to‘xtatish|Narxni muzlatish
+26|Pulning iqtisodiyotdagi asosiy vazifasi?|Ayirboshlashga vositachilik qilish|Soliqni bekor qilish|Resurs yaratish|Ehtiyojni cheklash
+27|Pulning muomaladan chiqishi bilan bog‘liq vazifasi?|Jamg‘arish vositasi|Muomala vositasi|Qiymat o‘lchovi|To‘lov vositasi
+28|Bozor iqtisodiyoti nima?|Erkin tanlov, raqobat va narxga asoslangan tizim|Markazdan rejalashtirilgan tizim|Urf-odatga asoslangan tizim|Pulsiz natural tizim
+29|Qaysi biri bozor iqtisodiyoti belgisi EMAS?|Markazlashgan direktiv rejalashtirish|Raqobat|Erkin narx|Xususiy mulk
+30|Qaysi biri bozor sub’ekti EMAS?|Tovar|Uy xo‘jaligi|Korxona|Davlat
+31|Ayirboshlashga jalb qilingan resurs va natijalar nima tarkibiga kiradi?|Bozor ob’ekti|Bozor sub’ekti|Bozor infratuzilmasi|Bozor mexanizmi
+32|Bozor sub’ekti kim?|Bozor munosabatlari qatnashchisi|Sotiladigan tovar|Pul birligi|Narx darajasi
+33|Toshkent, London, Nyu-York bozorlari qaysi turga kiradi?|Mahalliy (hududiy)|Milliy|Mintaqaviy|Jahon
+34|Bozor infratuzilmasi?|Bozorga xizmat qiluvchi muassasalar tizimi|Faqat yo‘llar|Sotuvdagi tovarlar|Iste’molchilar guruhi
+35|Bir tizimdan boshqasiga o‘tish yo‘llari?|Evolyutsion (bosqichma-bosqich) va inqilobiy|Faqat urush|Faqat islohotsiz|Ekstensiv va intensiv
+36|«Karaxt qilib davolash» usuli?|Islohotlarni keskin, birdaniga o‘tkazish|Bosqichma-bosqich o‘tish|Narxni qat’iy belgilash|Rejali iqtisodiyotga qaytish
+37|Pul bilan ta’minlangan ehtiyoj?|Talab|Taklif|Naflilik|Daromad
+38|Alohida iste’molchining talabi?|Yakka talab|Bozor talabi|Yalpi talab|Potensial talab
+39|Ko‘p iste’molchilarning bir tovarga talablari yig‘indisi?|Bozor talabi|Yakka talab|Yalpi taklif|Ehtiyoj
+40|Talab qonuni?|Narx oshsa, talab miqdori kamayadi|Narx oshsa, talab oshadi|Talab narxga bog‘liq emas|Taklif talabni yaratadi
+41|Taklif nima?|Ma’lum narxda sotishga chiqarilgan tovar miqdori|Pulli ehtiyoj|Sotib olingan tovar|Ombor sig‘imi
+42|Taklif qonuni?|Narx oshsa, taklif miqdori oshadi|Narx oshsa, taklif kamayadi|Taklif o‘zgarmaydi|Daromad oshsa, narx tushadi
+160|Monopsoniya?|Bozorda yagona xaridor hukmronligi|Yagona sotuvchi|Bir necha sotuvchi|Ko‘p xaridor
+43|Narx nima?|Tovar qiymatining puldagi ifodasi|Ishlab chiqarish hajmi|Soliq turi|Foyda normasi
+44|Talab va taklif mosligi orqali bajariladigan narx vazifasi?|Muvozanatlash|Hisob-o‘lchov|Taqsimlash|Axborot
+45|Budjet hisobidan arzonlashtirilgan narx?|Dotatsiyali narx|Demping|Erkin|Monopol
+46|Raqiblarni siqib chiqarish uchun maxsus past narx?|Demping narx|Dotatsiyali|Shartnomaviy|Limitlangan
+47|Yuqori-quyi chegarasi davlat belgilagan narx?|Limitlangan narx|Erkin|Demping|Shartnomaviy
+48|Sotuvchi-xaridor kelishib shartnomada qayd etgan narx?|Shartnomaviy narx|Limitlangan|Dotatsiyali|Demping
+49|Talab va taklif asosida shakllanadigan narx?|Erkin (bozor) narx|Davlat narxi|Dotatsiyali|Limitlangan
+50|Raqibni yengish uchun narxni pasaytirish narxning qaysi vazifasi?|Raqobat vositasi|Hisob-o‘lchov|Taqsimlash|Ijtimoiy himoya
+51|Narxlar orasidagi farqning puldagi ifodasi?|Narx navari (farqi)|Narx indeksi|Foyda normasi|Inflyatsiya sur’ati
+52|Davlat korxonalari guruhlari?|Byudjet va xo‘jalik hisobidagi|Xususiy va oilaviy|Ochiq va yopiq aksiyadorlik|Savdo va shaxsiy
+53|Kooperativ tadbirkorlik?|A’zolar mulk va mehnatini birlashtirgan faoliyat|Bir kishining biznesi|Davlat boshqaruvi|Faqat aksiya savdosi
+54|Asosiy kapital?|Uzoq xizmat qilib, qiymatini qismlab o‘tkazadi|Bir siklda to‘liq sarflanadi|Faqat naqd pul|Ish haqi fondi
+55|Aylanma kapital?|Bir siklda qiymatini to‘liq o‘tkazadi|Yillab xizmat qiladi|Bino va inshootlar|Faqat yer
+56|Korxonaning tashqi xarajati?|Chetdan sotib olingan xomashyo haqi|O‘z binosidan foydalanish|O‘z pulidan foydalanish|Egasining o‘z mehnati
+57|Foyda nima?|Daromad minus xarajat|Jami tushum|Jami xarajat|Ish haqi fondi
+58|Foyda normasi?|Foydaning xarajatlarga foizdagi nisbati|Tushum minus xarajat|Xarajatning mahsulotga nisbati|Ish haqining foydaga nisbati
+59|Ish haqi?|Ishchi kuchi (mehnat) narxi|Kapital daromadi|Yer daromadi|Tadbirkor foydasi
+60|Real ish haqi?|Nominal ish haqiga sotib olsa bo‘ladigan tovar-xizmatlar|Qo‘lga olingan pul miqdori|Soliqqacha maosh|Eng kam maosh
+61|Pul shaklidagi ish haqi?|Nominal|Real|Natural|Minimal
+62|Mahsulot miqdori va sifatiga qarab to‘lanadigan ish haqi?|Ishbay|Vaqtbay|Nominal|Real
+63|Malaka, sifat va ishlangan vaqtga qarab to‘lanadigan ish haqi?|Vaqtbay|Ishbay|Natural|Real
+64|Yerga egalik, tasarruf va foydalanish munosabatlari?|Agrar munosabatlar|Moliya|Savdo|Kredit
+65|Xususiy yer mulkchiligi unumdorlikdan qat’i nazar beradigan renta?|Absolyut renta|Differensial I|Differensial II|Monopol
+66|Intensiv foydalanishdan (iqtisodiy unumdorlik) renta?|Differensial renta II|Differensial renta I|Absolyut|Monopol
+67|Tabiiy unumdorlik va bozorga yaqinlikdan renta?|Differensial renta I|Differensial renta II|Absolyut|Monopol
+68|Monopol renta?|Noyob sharoitli yerdagi mahsulotning monopol narxidan daromad|Har qanday yer ijarasi|Qo‘shimcha kapitaldan daromad|Yer solig‘i
+69|Yetishtirish, saqlash, qayta ishlash, yetkazish tarmoqlari birikmasi?|Agrosanoat majmuasi|Agrobiznes|Fermer xo‘jaligi|Klaster birjasi
+70|Qishloq xo‘jaligi sohalaridagi tadbirkorlik?|Agrobiznes|Agrosanoat majmuasi|Lizing|Franchayzing
+71|Hodisalarni ajratib va o‘zaro ta’sirda o‘rganadigan usullar?|Analiz va sintez|Induksiya va deduksiya|Tarixiylik va mantiqiylik|Eksperiment
+72|Doimiy, takrorlanuvchi sabab-oqibat aloqalari?|Iqtisodiy qonun|Kategoriya|Model|Gipoteza
+73|Barcha bosqichlarda amal qiladigan qonunlar?|Umumiy iqtisodiy qonunlar|Maxsus|Xususiy|Oraliq
+74|Asar, ixtiro, kashfiyot yaratish qaysi soha?|Nomoddiy ishlab chiqarish|Moddiy ishlab chiqarish|Qishloq xo‘jaligi|Sanoat
+75|Huquqiy maslahat, o‘qitish qaysi soha?|Xizmat ko‘rsatish (nomoddiy)|Moddiy ishlab chiqarish|Qurilish|Sanoat
+76|Vaqt birligida mahsulot yaratish qobiliyati?|Mehnat unumdorligi|Mehnat intensivligi|Mehnat sig‘imi|Fond qaytimi
+77|Tushum 104 mln, foyda 24 mln. Foyda me’yori?|30%|23%|24%|80%
+78|Mehnat unumdorligi qanday aniqlanadi?|Mahsulot miqdori ÷ sarflangan ish vaqti|Vaqt ÷ narx|Foyda ÷ kapital|Xarajat ÷ tushum
+79|Ko‘p ukladli iqtisodiyotda ustuvorlik nimaga beriladi?|Xususiy mulk va tadbirkorlikka|Faqat davlat mulkiga|Natural xo‘jalikka|Monopoliyaga
+80|O‘z ehtiyoji uchun ishlab chiqarish?|Natural|Tovar|Ommaviy|Seriyali
+81|Bozorda sotish uchun ishlab chiqarish?|Tovar ishlab chiqarish|Natural|Yordamchi|Uy xo‘jaligi
+82|Tovar xo‘jaligining shart-sharoitlari?|Mehnat taqsimoti va mulkiy alohidalashuv|Natural xo‘jalik|Narx nazorati|Umumiy mulk
+83|Ijtimoiy zaruriy naflilik?|Jamiyat tan olgan, talabga mos naflilik|Bir kishining didi|Tovar og‘irligi|Ishlab chiqarish xarajati
+84|Tovar qiymati qanday mehnat sarfini ifodalaydi?|Ijtimoiy zaruriy|Individual|Oddiy|Konkret
+85|Tovarning navbatdagi birligi nafliligi nega pasayadi?|Ehtiyoj to‘yinib boradi|Narx oshadi|Sifat yomonlashadi|Daromad ko‘payadi
+86|Moliya-kredit infratuzilmasi?|Banklar, sug‘urta, fond birjasi|Omborlar, do‘konlar|Maktab, shifoxona|Axborot agentliklari
+87|Tovar va xizmatlar muomalasi infratuzilmasi?|Tovar birjasi, savdo uylari, auksion|Banklar, sug‘urta|Mehnat birjasi|Statistika idoralari
+88|Ijtimoiy soha infratuzilmasi?|Mehnat birjasi, ijtimoiy xizmat muassasalari|Tovar birjasi|Banklar|Valyuta birjasi
+89|Axborot xizmati idoralari?|Axborot markazlari, reklama va konsalting|Omborlar|Lombardlar|Poliklinikalar
+90|Valyutalar erkin oldi-sotdi qilinadigan birja?|Valyuta birjasi|Fond|Tovar|Mehnat
+91|Qimmatli qog‘ozlarning tashkiliy bozori?|Fond birjasi|Valyuta birjasi|Tovar birjasi|Mehnat birjasi
+92|Ishchi kuchi vositachisi, ishsizlarni ro‘yxatga oluvchi?|Mehnat birjasi|Fond birjasi|Tovar birjasi|Valyuta birjasi
+93|Narx 1% o‘zgarsa talab necha % o‘zgarishi?|Talabning narx egiluvchanligi|Daromad egiluvchanligi|Taklif egiluvchanligi|Chekli naflilik
+94|Talab > taklif bo‘lsa?|Taqchillik, narx oshadi|Ortiqchalik, narx tushadi|Muvozanat|Narx o‘zgarmaydi
+95|Talab < taklif bo‘lsa?|Ortiqchalik, narx tushadi|Taqchillik, narx oshadi|Muvozanat|Talab yo‘qoladi
+96|Bozor muvozanati?|Talab miqdori taklif miqdoriga tengligi|Narxning nolga tengligi|Talabning ustunligi|Taklifning ustunligi
+97|Tovar taqchilligi?|Talabning taklifdan ortiqligi|Taklifning talabdan ortiqligi|Muvozanat|Narx pasayishi
+98|Bozorni tartibga solish mexanizmi?|Talab, taklif, narx va raqobat ta’siri|Faqat direktiv reja|Urf-odat|Natural almashuv
+99|Raqobat usullari?|Narx vositasida va narxsiz|Ichki va tashqi qarz|Ekstensiv va intensiv|Naqd va nasiya
+100|Narx erkin shakllanadigan raqobat?|Erkin (mukammal) raqobat|Monopoliya|Oligopoliya|Monopsoniya
+101|O‘zbekistonda monopolizm qanday tartibga solinadi?|Monopoliyaga qarshi (raqobat) qonunchiligi bilan|Tartibga solinmaydi|Faqat urf-odat bilan|Xususiy mulkni taqiqlab
+102|Tadbirkorlik?|Tavakkal qilib foyda olishga qaratilgan tashabbus|Faqat yollanma ish|Xayriya|Davlat xizmati
+103|Tadbirkorlik faoliyati?|Mustaqil, o‘z javobgarligida daromad olish faoliyati|Maosh uchun ishlash|Pensiya olish|Iste’mol qilish
+104|Aksiyadorlik jamiyatida kreditor kim?|Obligatsiya egasi|Oddiy aksiya egasi|Imtiyozli aksiya egasi|Direktor
+105|Aksiyadorlik jamiyati?|Kapitali aksiyalarga bo‘lingan korxona|Bir kishilik korxona|Davlat idorasi|Jamg‘arma fondi
+106|Aralash kompaniyalar?|Turli mulk shakllari kapitali qatnashgan|Faqat davlat mulki|Faqat oilaviy|Faqat bir sheriklik
+107|Amortizatsiya qanday jarayon?|Asosiy kapital qiymatini mahsulotga asta o‘tkazish|Ish haqini to‘lash|Xomashyo xaridi|Soliq to‘lash
+108|Amortizatsiya normasi?|Yillik ajratmaning asosiy kapitalga % nisbati|Foydaning tushumga nisbati|Ish haqi ulushi|Soliq stavkasi
+109|Doimiy xarajatlar?|Ishlab chiqarish hajmiga bog‘liq emas|Hajm bilan o‘zgaradi|Faqat xomashyo|Faqat ishbay haq
+110|O‘zgaruvchan xarajatlar?|Ishlab chiqarish hajmiga bog‘liq|Hajmga bog‘liq emas|Ijara haqi|Bino amortizatsiyasi
+111|O‘zgaruvchan xarajat elementi?|Xomashyo|Ijara haqi|Sug‘urta to‘lovi|Direktor okladi
+112|O‘rtacha xarajat?|Bir birlik mahsulotga to‘g‘ri keladigan xarajat|Jami xarajat|Qo‘shimcha birlik xarajati|Doimiy xarajat
+113|Korxonaning ichki xarajati?|O‘z binosidan foydalanish qiymati|Xomashyo xaridi|Yollanma ishchi maoshi|Elektr to‘lovi
+114|Tuproq unumdorligi?|Tuproqning hosil berish qobiliyati|Yer maydoni|Yer narxi|Ijara haqi
+115|Yerning boshqa vositalardan farqi?|Cheklangan, ko‘paytirib bo‘lmaydi, to‘g‘ri foydalansa eskirmaydi|Tez eskiradi|Cheksiz yaratiladi|Istalgan joyga ko‘chiriladi
+116|Yerga egalik deganda?|Yerga egalik huquqining tan olinishi|Hosilni sotish|Yerni ijaraga olish|Soliq to‘lash
+117|Yerga egalik huquqini tan olish qanday nomlanadi?|Yerga egalik|Yerdan foydalanish|Yer ijarasi|Yer rentasi
+118|Qaysi uchastkada differensial renta I hosil bo‘lmaydi?|Eng yomon yerda|Eng yaxshi yerda|O‘rtacha yerda|Bozorga yaqin unumdor yerda
+119|Renta to‘g‘ri berilgan band?|Mulkdan tadbirkorlik qilmasdan olinadigan barqaror daromad|Mehnat haqi|Savdo tushumi|Davlat solig‘i
+120|Unumdorlik va joylashuv farqidan renta?|Differensial renta|Absolyut|Monopol|Iqtisodiy bo‘lmagan
+121|Agrosanoat integratsiyasi?|Qishloq xo‘jaligi va sanoatning ishlab chiqarishda birlashuvi|Yerni bo‘lib berish|Importni to‘xtatish|Faqat dehqonchilik
+122|Iqtisodiy model?|Iqtisodiy jarayonning soddalashtirilgan tasviri|Haqiqiy korxona|Huquqiy hujjat|Pul birligi
+124|Ishlab chiqarish omillari?|Ishlab chiqarishda qatnashadigan resurslar|Tayyor tovarlar|Faqat pul|Iste’molchilar
+125|Ishlab chiqarish xarajatlari?|Mahsulot yaratishga sarflar|Sof foyda|Jami tushum|Jamg‘arma
+126|Texnika o‘zgarmay, omillar miqdori ko‘payib erishiladigan o‘sish?|Ekstensiv|Intensiv|Innovatsion|Nol o‘sish
+127|Doimiy + o‘zgaruvchan xarajat?|Umumiy (yalpi) xarajat|O‘rtacha|Chekli|Ichki
+128|Merkantilizm qarashi?|Boylik manbai savdo, boylik — pul va oltin|Boylik faqat yerdan|Qiymat mehnatdan|Davlat aralashmasin
+129|Joriy narxlar?|Shu davrda amalda bo‘lgan narxlar|Bazis yil narxlari|Qiyosiy narxlar|Kelgusi narxlar
+130|Qaysi biri o‘zgaruvchan xarajatni ta’riflaydi?|Mahsulot hajmi bilan o‘zgaradi|Hamisha bir xil|Faqat yilda bir to‘lanadi|Nol hajmda eng katta
+131|Tovar-xizmat sotishdan tushgan mablag‘?|Pul tushumi (yalpi daromad)|Sof foyda|Renta|Dividend
+132|O‘z resurslaridan foydalanish xarajatlari?|Ichki xarajatlar|Tashqi|Doimiy|Chekli
+133|Chekli naflilikning kamayish qonuni?|Har qo‘shimcha birlik nafi kamayib boradi|Umumiy naf darhol nol bo‘ladi|Narx oshsa naf oshadi|Har birlik nafi teng
+134|Fan sifatida qachon shakllana boshlagan?|XVII asrda|X asrda|XX asrda|Miloddan avval V asrda
+135|Aniq miqdor deganda?|Ma’lum vaqt va joyda o‘lchanadigan kattalik|Taxminiy fikr|Sifat belgisi|Nazariy g‘oya
+136|Iqtisodiy o‘sish mazmuni?|Ishlab chiqarish hajmining (YAIM) ko‘payishi|Narxlar o‘sishi|Aholi qarzi oshishi|Pul emissiyasi
+137|Umumiy iqtisodiy qonunlarga misol?|Ehtiyojlarning yuksalib borishi qonuni|Qiymat qonuni|Monopol foyda qonuni|Reja qonuni
+139|Takror ishlab chiqarish nazariyasini birinchi yaratganlar?|Fiziokratlar (F. Kene)|Merkantilistlar|Monetaristlar|Keynschilar
+140|O‘sish sur’ati ko‘rsatkichlari?|Real YAIM va aholi jon boshiga o‘sish sur’ati|Aholi soni|Bank soni|Yer maydoni
+141|Ehtiyojlar qondirilish darajasi qanday aniqlanadi?|Haqiqiy iste’molni me’yoriy ehtiyojga solishtirib|Narxlar soni bilan|Korxonalar soni bilan|Soliq miqdori bilan
+142|O‘sish sur’ati ahamiyatini ko‘rsatuvchi qoida?|«70 qoidasi»|«80/20 qoidasi»|«Oltin kesim»|«3 sigma»
+143|Sivilizatsion yondashuvdagi 5 bosqich?|Neolit, Sharq-antik, ilk industrial, industrial, postindustrial|Ibtidoiy, quldorlik, feodal, kapital, kommunizm|An’anaviy, bozor, reja, aralash, o‘tish|Tosh, bronza, temir, bug‘, atom
+144|Omillar unumdorligi pasayganda o‘sish qanday ta’minlanadi?|Intensiv: yangi texnika va texnologiya bilan|Faqat ko‘proq ishchi bilan|Pul bosib|Narx oshirib
+145|Iqtisodiy samaradorlik qanday aniqlanadi?|Natija ÷ xarajat|Xarajat + natija|Narx × vaqt|Soliq ÷ aholi
+146|O‘sishga salbiy ta’sir qiluvchi omil?|Yuqori inflyatsiya|Investitsiya|Texnika taraqqiyoti|Malaka oshishi
+148|Samaradorlik?|Kam sarf bilan ko‘p natija|Ko‘p sarf|Ko‘p ishchi|Yuqori narx
+149|Pul agregatlari?|Likvidligiga ko‘ra pul massasi ko‘rsatkichlari (M0–M3)|Banknot bosish uskunalari|Soliq turlari|Valyuta birjalari
+150|Asosiy ishlab chiqarish omillari?|Yer, mehnat, kapital|Pul, narx, foyda|Talab, taklif, raqobat|Soliq, kredit, foiz
+151|Qaysi mulk ob’ekti shaxsan iste’mol qilinadi?|Iste’mol buyumlari|Zavod dastgohi|Temir yo‘l|Elektr stansiya
+152|Doiraviy aylanish modeli qatnashchilari?|Uy xo‘jaliklari, firmalar, davlat|Faqat banklar|Talab va taklif|Yer va kapital
+153|Narxga talab egiluvchanligi qachon yuqori?|O‘rinbosarlar ko‘p bo‘lganda|Zarur tovar bo‘lganda|O‘rinbosar yo‘qligida|Xarajat juda arzimas bo‘lganda
+154|Taklif qisqarishi (talab o‘zgarmasa) nimaga olib keladi?|Narx oshishiga|Narx pasayishiga|Ortiqchalikka|Sotuv ko‘payishiga
+155|Shaxsiy-insoniy omil?|Mehnat va tadbirkorlik; ular faol, moddiy omillarni harakatga keltiradi|Yer va suv; tabiat in’omi|Dastgohlar; eskiradi|Pul; foiz keltiradi
+156|Me’yoriy (chekli) xarajatga bevosita ta’sir qiluvchi xarajat?|O‘zgaruvchan xarajatlar|Doimiy|Ijara haqi|Amortizatsiya
+157|Ish haqi stavkasi o‘sishi omili?|Unumdorlik va malaka oshishi|Ishsizlik ko‘payishi|Mehnatga talab kamayishi|Unumdorlik pasayishi
+158|Mukammal raqobatda bitta firma taklifini qisqartirsa?|Bozor narxi o‘zgarmaydi|Narx keskin oshadi|Narx tushadi|Firma monopolist bo‘ladi`.split("\n").map(l=>l.split("|"));
+const $=document.getElementById("app"),mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);let Q,i,s,W,R,P;
+// SHU YERGA Apps Script havolasini qo'ying:
+const URL_="https://script.google.com/macros/s/AKfycbz8azfniS22cvimUb3uENvfNG2VIgM0PwsZtMt9ZhVsFI3jxVwUMEG2SKZKv4zW-H4gKg/exec";
+const load=k=>{try{return localStorage.getItem(k)||""}catch(e){return ""}},save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+let N=load("n"),G=load("g"),T=JSON.parse(load("q")||"[]"),busy=false;
+async function flush(){if(busy)return;busy=true;for(let n=0;T.length&&n<6;){try{const r=await fetch(URL_,{method:"POST",body:JSON.stringify(T[0])});if((await r.text())!="ok")throw 0;T.shift();save("q",JSON.stringify(T))}catch(e){n++;await new Promise(f=>setTimeout(f,n*2000+Math.random()*4000))}}busy=false;status()}
+function status(){const e=document.getElementById("st");if(e)e.textContent=T.length?"Natija hali yuborilmadi. Internetni tekshirib, sahifani yopmay kuting yoki keyinroq qayta oching.":"Natijangiz saqlandi ✓"}
+function field(ph,v){const e=el("input","");e.placeholder=ph;e.value=v;return e}
+function el(t,x,p=$){const e=document.createElement(t);e.textContent=x;p.append(e);return e}
+function home(){$.innerHTML="";el("h1","Iqtisodiyot nazariyasi testi");el("p",D.length+" savol, har birida 4 variant. Norasmiy mashq testi. Ism, guruh va natijangiz saqlanadi.");const a=field("Familiya va ism",N),b=field("Guruh",G);a.oninput=()=>save("n",N=a.value);b.oninput=()=>save("g",G=b.value);el("button","Tartib bilan").onclick=()=>go(D);el("button","Aralash, 30 ta").onclick=()=>go(mix(D).slice(0,30));el("button","Hammasi aralash").onclick=()=>go(mix(D));const S=el("select","");el("option","Bo‘lim tanlang (30 tadan)",S);for(let k=0;k<D.length;k+=30)el("option",`${k+1}–${Math.min(k+30,D.length)}-savollar`,S).value=k;S.onchange=()=>go(D.slice(+S.value,+S.value+30))}
+function go(l){if(!N.trim()||!G.trim()){alert("Avval familiya, ism va guruhingizni yozing");return}R=l!==W;P=l.length==D.length?(l===D?"Tartib bilan":"Hammasi aralash"):l.length==30&&D.indexOf(l[1])!=D.indexOf(l[0])+1?"Aralash 30":`${D.indexOf(l[0])+1}-savoldan`;Q=l;i=s=0;W=[];show()}
+function show(){$.innerHTML="";if(i==Q.length){el("h1",`Natija: ${s} / ${Q.length} (${Math.round(s*100/Q.length)}%)`);if(W.length)el("button",`Xatolarni qayta ishlash (${W.length})`).onclick=()=>go(W);el("button","Bosh sahifa").onclick=home;if(R){R=false;T.push({id:Date.now()+"-"+Math.random().toString(36).slice(2),name:N,group:G,part:P,score:s,total:Q.length});save("q",JSON.stringify(T));el("p","Yuborilmoqda…").id="st";flush()}return}const q=Q[i];el("p",`${i+1} / ${Q.length} · to‘g‘ri: ${s}`);el("h1",q[1]);const B=mix(q.slice(2)).map(o=>{const b=el("button",o);b.onclick=()=>{B.forEach(x=>{x.disabled=true;if(x.textContent==q[2])x.className="ok"});if(o==q[2])s++;else{b.className="no";W.push(q)}el("button",i+1<Q.length?"Keyingi savol":"Natijani ko‘rish").onclick=()=>{i++;show()}};return b});el("button","Testni tugatish").onclick=home}
+home();if(T.length)flush()</script></html>
